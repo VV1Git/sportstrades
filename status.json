@@ -1,0 +1,24 @@
+{
+ "updated": "2026-12-26T18:27:53+00:00",
+ "scans_this_process": 4,
+ "bankroll": 10000.0,
+ "cash_available": 10392.4726594946,
+ "deployed": 1.96275,
+ "realized_pnl": 394.4354094946007,
+ "locked_in_profit_open": 0.037250000000000005,
+ "simulated_total_profit": 394.4726594946007,
+ "trades_open": 1,
+ "trades_settled": 113,
+ "settled_wins": 113,
+ "opportunities_logged": 668,
+ "last_scan": {
+  "id": 2042,
+  "games": 160,
+  "kalshi_outcomes": 550,
+  "poly_outcomes": 45005,
+  "opportunities": 0,
+  "taken": [],
+  "seconds": 90.9
+ },
+ "last_settlement": null
+}
